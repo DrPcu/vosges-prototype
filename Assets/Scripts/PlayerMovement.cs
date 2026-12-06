@@ -4,8 +4,8 @@ public class PlayerMovement : MonoBehaviour
 {
     public float speed = 5f;
     public float sprintSpeed = 10f;
-    public float jumpForce = 5f;
-    public float gravity = -9.81f;
+    public float jumpForce = 7f;
+    public float gravity = -20f;
     public float crouchSpeed = 2.5f;
     public float normalHeight = 2f;
     public float crouchHeight = 1f;
