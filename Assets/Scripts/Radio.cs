@@ -3,15 +3,22 @@ using UnityEngine;
 public class Radio : MonoBehaviour
 {
 
-    private AudioSource
+    private AudioSource audioSource;
 
     // Update is called once per frame
-    void Update()
+    void Start()
     {
-        
+        audioSource = GetComponent<AudioSource>();
     }
     public void Toggle()
     {
-        if
+        if (audioSource.isPlaying)
+        {
+            audioSource.Stop();
+        }
+        else
+        {
+            audioSource.Play();
+        }
     }
 }
