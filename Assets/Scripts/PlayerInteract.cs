@@ -12,9 +12,9 @@ public class PlayerInteract : MonoBehaviour
         // 1. Пускаем луч каждый кадр
         if (Physics.Raycast(transform.position, transform.forward, out hit, interactDistance))
         {
-            Radio radio = hit.collider.GetComponent<Radio>();
+            IInteractable interactable = hit.collider.GetComponent<IInteractable>();
 
-            if (radio != null)
+            if (interactable != null)
             {
                 // Смотрим на радио — показываем подсказку
                 interactPrompt.SetActive(true);
@@ -22,7 +22,7 @@ public class PlayerInteract : MonoBehaviour
                 // И только теперь проверяем нажатие E
                 if (Input.GetKeyDown(KeyCode.E))
                 {
-                    radio.Toggle();
+                    interactable.Interact();
                 }
 
                 return; // выходим из Update, чтобы не сработала строчка скрытия ниже

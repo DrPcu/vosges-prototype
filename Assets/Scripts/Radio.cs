@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Radio : MonoBehaviour
+public class Radio : MonoBehaviour, IInteractable
 {
 
     private AudioSource audioSource;
@@ -10,7 +10,7 @@ public class Radio : MonoBehaviour
     {
         audioSource = GetComponent<AudioSource>();
     }
-    public void Toggle()
+    public void Interact()
     {
         if (audioSource.isPlaying)
         {
