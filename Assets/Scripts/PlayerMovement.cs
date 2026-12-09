@@ -62,11 +62,12 @@ public class PlayerMovement : MonoBehaviour
         {
             velocity.y = jumpForce;
         }
-        
+
 
         Vector3 move = transform.right * x + transform.forward * z;
-        controller.Move(move * currentSpeed * Time.deltaTime);
         velocity.y += gravity * Time.deltaTime;
-        controller.Move(velocity * Time.deltaTime);
+
+        Vector3 finalMove = (move * currentSpeed) + velocity;
+        controller.Move(finalMove * Time.deltaTime);
     }
 }
