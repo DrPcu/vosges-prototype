@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Custom_NightCosmosSkybox
+  m_Shader: {fileID: 4800000, guid: 71441b4f03793364fb82649913e6a8e4, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _AirglowIntensity: 0.02
+    - _CloudCoverage: 0.467
+    - _CloudOpacity: 0.76
+    - _CloudSpeed: 0.119
+    - _HorizonExponent: 3.8
+    - _HorizonGlowIntensity: 0.22
+    - _MilkyWayIntensity: 0.41
+    - _MilkyWayTilt: -1.02
+    - _MoonIntensity: 0.29
+    - _MoonPhase: -0.53
+    - _MoonPitch: 0.47
+    - _MoonSize: 0.018
+    - _MoonYaw: -1.3
+    - _RotationSpeed: 0.0027
+    - _StarBrightness: 2.91
+    - _StarDensity: 0.476
+    - _TwinkleSpeed: 2.07
+    m_Colors:
+    - _HorizonColor: {r: 0.0008454987, g: 0.1792453, b: 0.13968982, a: 1}
+    - _HorizonGlowColor: {r: 0.34999996, g: 0.21999997, b: 0.13999996, a: 1}
+    - _MilkyWayColor: {r: 0.27999997, g: 0.37999994, b: 0.68, a: 1}
+    - _MilkyWayCoreColor: {r: 0.78, g: 0.56, b: 0.41999996, a: 1}
+    - _ZenithColor: {r: 0, g: 0.14958961, b: 0.2924528, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
