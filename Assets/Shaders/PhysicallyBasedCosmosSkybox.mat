@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: PhysicallyBasedCosmosSkybox
+  m_Shader: {fileID: 4800000, guid: 30b25a529a5b5414088d77ca86b06bea, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _AUTOMOONPHASE_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _CloudNoiseTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AirglowIntensity: 0.025
+    - _ApplyInternalACES: 0
+    - _AtmosphereThickness: 1
+    - _AutoMoonPhase: 1
+    - _CirrusAmount: 0.42
+    - _CirrusIntensity: 0.55
+    - _CloudCoverage: 0.48
+    - _CloudDensity: 1.25
+    - _CloudEdgeSharpness: 0.11
+    - _CloudMorphSpeed: 0.006
+    - _CloudScale: 1.35
+    - _CloudShadowStrength: 0.85
+    - _CloudSilverLining: 1.15
+    - _CloudSpeed: 0.012
+    - _CloudWindAngle: 0.45
+    - _CloudWindSpeed: 0.014
+    - _CumulusAmount: 0.48
+    - _CumulusScale: 1
+    - _Exposure: 1.05
+    - _HazeDensity: 0.85
+    - _HorizonGlowIntensity: 0.18
+    - _LenticularAmount: 0
+    - _LenticularAzimuth: 0.6
+    - _LenticularElevation: 0.22
+    - _MilkyWayIntensity: 0.95
+    - _MilkyWayTilt: 0.55
+    - _MoonIntensity: 0.66
+    - _MoonPhase: 0.34
+    - _MoonPitch: 0.3370346
+    - _MoonSize: 0.015
+    - _MoonYaw: 1.481334
+    - _NacreousAmount: 0
+    - _NoctilucentAmount: 0
+    - _OzoneStrength: 1.25
+    - _RotationSpeed: 0.0018
+    - _StarBrightness: 2.85
+    - _StarDensity: 0.78
+    - _StratusAmount: 0.25
+    - _SunAureoleStrength: 1.45
+    - _SunDiskSize: 0.0095
+    - _SunIntensity: 18
+    - _SunPitch: -0.11794229
+    - _SunYaw: -1.1433142
+    - _TwinkleSpeed: 4.2
+    m_Colors:
+    - _CloudBounceTint: {r: 0.54999995, g: 0.41999996, b: 0.47999996, a: 1}
+    - _HorizonColor: {r: 0.11999995, g: 0.03, b: 0.21999997, a: 1}
+    - _HorizonGlowColor: {r: 0.27999997, g: 0.15999997, b: 0.13999996, a: 1}
+    - _MilkyWayColor: {r: 0.27999997, g: 0.37999994, b: 0.68, a: 1}
+    - _MilkyWayCoreColor: {r: 0.78, g: 0.56, b: 0.41999996, a: 1}
+    - _ZenithColor: {r: 0.044999972, g: 0.015, b: 0.09499996, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
